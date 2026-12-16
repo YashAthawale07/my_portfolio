@@ -49,7 +49,7 @@ const projects: Project[] = [
     tags: ["React.js", "Spring Boot", "MongoDB", "REST APIs"],
     visual: "project-visual-inventory",
     githubUrl: "https://github.com/YashAthawale07/Inventory-Management-System",
-    demoUrl: "",
+    demoUrl: "https://imsbyyash.vercel.app/",
     images: [],
   },
   // {
