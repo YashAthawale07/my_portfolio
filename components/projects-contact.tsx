@@ -27,7 +27,7 @@ const projects: Project[] = [
     tags: ["Java", "Spring Boot", "Spring AI", "React.js", "PostgreSQL", "pgvector", "JWT"],
     visual: "project-visual-docmind",
     githubUrl: "https://github.com/YashAthawale07/Doc_Mind",
-    demoUrl: "",
+    demoUrl: "https://docmind-yash.vercel.app/",
     images: [],
   },
   {
