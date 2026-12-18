@@ -32,13 +32,13 @@ const projects: Project[] = [
   },
   {
     number: "02",
-    title: "Geolocation-Based Attendance App",
-    subtitle: "Automated attendance, verified by location",
-    description: "A Flutter mobile app built around geofencing, with 10+ REST APIs and role-based access for streamlined attendance.",
+    title: "GeoTracker",
+    subtitle: "Geolocation-Based Attendance App",
+    description: "A web app and flutter app built around geofencing, with 10+ REST APIs and role-based access for streamlined attendance.",
     tags: ["Spring Boot", "Flutter", "MongoDB", "REST APIs"],
     visual: "project-visual-geo",
     githubUrl: "https://github.com/YashAthawale07",
-    demoUrl: "",
+    demoUrl: "https://geotracker-yash.vercel.app/",
     images: [],
   },
   {
